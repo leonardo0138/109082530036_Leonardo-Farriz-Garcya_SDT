@@ -745,7 +745,7 @@ int main() {
 ```
 
 ### Output Unguided 1 :
-<img src = "" >
+<img src = "https://github.com/leonardo0138/109082530036_Leonardo-Farriz-Garcya_SDT/blob/main/modul_10/output/soal.png" >
 
 <p>Di `bstree.h`, `infotype` adalah nama lain untuk `int`, dan `struct Node` berisi `info` (angkanya) serta dua pointer, yaitu `left` dan `right`, yang menunjuk ke anak kiri dan anak kanan. `address` adalah nama lain untuk pointer ke `Node`, dan `Nil` dipakai sebagai tanda bahwa tidak ada node (nilainya `NULL`). Header ini juga memuat deklarasi sepuluh fungsi: `alokasi()`, `insertNode()`, `findNode()`, tiga fungsi penelusuran (`printInorder()`, `printPreorder()`, `printPostorder()`), dan tiga fungsi hitung (`hitungJumlahNode()`, `hitungTotalInfo()`, `hitungKedalaman()`). Baris `#ifndef`, `#define`, dan `#endif` mencegah header terbaca dua kali.</p>
  
