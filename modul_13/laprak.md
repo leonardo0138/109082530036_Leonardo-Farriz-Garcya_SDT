@@ -1173,7 +1173,7 @@ int main() {
 ```
 
 ### Output Unguided 1 :
-<img src = "" >
+<img src = "https://github.com/leonardo0138/109082530036_Leonardo-Farriz-Garcya_SDT/blob/main/modul_13/output/soal1.png" >
 
 <p>Program ini membuat *Multi Linked List* (MLL) yang menyimpan data pegawai (induk) beserta anak-anaknya, dan kodenya dibagi jadi tiga file: `multilist.h`, `multilist.cpp`, dan `main.cpp`. MLL adalah linked list yang tiap node-nya punya list lain di dalamnya. Di sini, setiap pegawai punya list anak sendiri, dan kedua list berbentuk *doubly linked list*, jadi tiap node punya pointer `next` ke node sesudahnya dan `prev` ke node sebelumnya. Di `multilist.h`, `infotypeinduk` dan `infotypeanak` adalah nama lain untuk `int`, jadi data yang disimpan berupa angka (nomor pegawai dan nomor anak). `elemen_list_anak` berisi `info`, `next`, dan `prev`, dan `listanak` menyimpan penunjuk `first` dan `last` dari satu list anak. `elemen_list_induk` berisi `info`, satu list anak (`lanak`) miliknya sendiri, serta `next` dan `prev`, dan `listinduk` menyimpan `first` dan `last` dari list induk. `address` dan `address_anak` adalah nama lain untuk pointer ke elemen induk dan elemen anak, `Nil` dipakai sebagai tanda tidak ada node (nilainya `NULL`), dan `boolean` adalah nama lain untuk `bool`. Header ini juga memuat deklarasi semua fungsi, dan baris `#ifndef`, `#define`, dan `#endif` mencegah header terbaca dua kali.</p>
  
@@ -1436,8 +1436,8 @@ int main() {
 ```
 
 ### Output Unguided 2 :
-<img src = "" >
-
+<img src = "https://github.com/leonardo0138/109082530036_Leonardo-Farriz-Garcya_SDT/blob/main/modul_13/output/soal2.png" >
+<img src = "https://github.com/leonardo0138/109082530036_Leonardo-Farriz-Garcya_SDT/blob/main/modul_13/output/soal2.1.png" >
 
 <p>Program ini membuat *circular singly linked list* untuk menyimpan data mahasiswa, dan kodenya dibagi jadi tiga file: `circularlist.h`, `circularlist.cpp`, dan `main.cpp`. Bedanya dengan singly linked list biasa, node terakhir pada circular list tidak menunjuk ke `Nil`, tetapi kembali ke node pertama, sehingga list membentuk lingkaran. Di `circularlist.h`, `struct mahasiswa` berisi `nama` dan `nim` (`string`), `jenis_kelamin` (`char`), dan `ipk` (`float`), dan `infotype` adalah nama lain untuk `mahasiswa`. `ElmList` membungkus satu `info` bersama pointer `next`, dan `address` adalah nama lain untuk pointer ke `ElmList`. `struct List` hanya punya `First`, yaitu penunjuk ke node pertama, dan `Nil` dipakai sebagai tanda list kosong (nilainya `NULL`). Header ini juga memuat deklarasi sebelas fungsi, dan baris `#ifndef`, `#define`, dan `#endif` mencegah header terbaca dua kali.</p>
  
