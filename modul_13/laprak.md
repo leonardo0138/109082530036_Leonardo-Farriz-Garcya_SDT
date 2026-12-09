@@ -1437,7 +1437,7 @@ int main() {
 
 ### Output Unguided 2 :
 <img src = "" >
-<img src = "" >
+
 
 <p>Program ini membuat *circular singly linked list* untuk menyimpan data mahasiswa, dan kodenya dibagi jadi tiga file: `circularlist.h`, `circularlist.cpp`, dan `main.cpp`. Bedanya dengan singly linked list biasa, node terakhir pada circular list tidak menunjuk ke `Nil`, tetapi kembali ke node pertama, sehingga list membentuk lingkaran. Di `circularlist.h`, `struct mahasiswa` berisi `nama` dan `nim` (`string`), `jenis_kelamin` (`char`), dan `ipk` (`float`), dan `infotype` adalah nama lain untuk `mahasiswa`. `ElmList` membungkus satu `info` bersama pointer `next`, dan `address` adalah nama lain untuk pointer ke `ElmList`. `struct List` hanya punya `First`, yaitu penunjuk ke node pertama, dan `Nil` dipakai sebagai tanda list kosong (nilainya `NULL`). Header ini juga memuat deklarasi sebelas fungsi, dan baris `#ifndef`, `#define`, dan `#endif` mencegah header terbaca dua kali.</p>
  
