@@ -661,7 +661,7 @@ int main() {
 ```
 
 ### Output Unguided 1 :
-<img src = "" >
+<img src = "https://github.com/leonardo0138/109082530036_Leonardo-Farriz-Garcya_SDT/blob/main/modul_14/output/image.png" >
 
 <p>Di `graph.h`, `infoGraph` adalah nama lain untuk `char`, jadi tiap node diberi nama berupa satu huruf. `ElmNode` menyimpan `info` (nama node), `visited` (penanda 0 atau 1 yang dipakai saat penelusuran), `firstEdge` (penunjuk ke edge pertama milik node itu), dan `Next` (penunjuk ke node berikutnya di daftar utama). `ElmEdge` menyimpan `Node` (node tujuan dari edge itu) dan `Next` (edge berikutnya milik node yang sama). `adrNode` dan `adrEdge` adalah nama lain untuk pointer ke `ElmNode` dan `ElmEdge`, dan `struct Graph` hanya punya `first`, yaitu penunjuk ke node pertama. Jadi graph ini terdiri dari satu linked list node, dan tiap node punya linked list edge sendiri. Header ini juga memuat deklarasi delapan fungsi, dan baris `#ifndef`, `#define`, dan `#endif` mencegah header terbaca dua kali.</p>
  
@@ -681,8 +681,10 @@ Level 3:              H
 <p>Program menampilkan adjacency list, lalu hasil DFS dan BFS yang dimulai dari A. DFS dari A masuk ke C lebih dulu karena C berada paling depan di daftar tetangga A, lalu turun ke G, H, F, dan E, baru kembali ke B dan D. BFS dari A mengunjungi kedua tetangga A (C lalu B), lalu tetangga-tetangga mereka (G, F, E, D), dan terakhir H di level paling bawah.</p>
 
 ## Kesimpulan
-
-<p></p>
+ 
+<p>BFS dan DFS ternyata mirip sekali. Keduanya memakai penanda <code>visited</code> agar simpul yang bisa dicapai lewat beberapa jalur, seperti H pada unguided yang terhubung ke empat simpul, tidak dicetak berulang dan penelusuran tidak berputar di lingkaran. Yang membedakan hanya tempat simpul menunggu gilirannya. Pada BFS simpul antre di queue sehingga penelusuran melebar per level (A C B G F E D H), sedangkan pada DFS simpul ditumpuk di stack atau lewat rekursi sehingga penelusuran masuk sedalam mungkin lebih dulu (A C G H F E B D). Rekursi pada unguided dan stack eksplisit pada guided mengerjakan hal yang sama, bedanya rekursi memakai call stack milik program. Sisi baru selalu disisipkan di depan list, penelusuran dari A pada unguided masuk ke C lebih dulu, bukan B yang lebih awal dihubungkan.</p>
+ 
+<p>Graph terasa seperti tempat bertemunya semua yang sudah dipelajari. Linked list menjadi wadah datanya, queue dan stack menjadi mesin penelusurannya, dan tree yang punya aturan hierarki kini diperlonggar: hubungan antar simpul boleh bercabang ke banyak arah dan boleh membentuk lingkaran. Hal-hal lama itu tidak diganti, hanya dipakai ulang dengan cara yang lebih bebas, dan itu yang membuat graph bisa dipakai untuk masalah yang tidak muat di struktur sebelumnya, seperti jaringan jalan atau urutan prasyarat.</p>
 
 ## Referensi
 
